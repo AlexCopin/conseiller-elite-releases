@@ -1,15 +1,15 @@
 {
-  "version": "0.7.7",
+  "version": "0.7.8",
   "date": "2026-12-16",
-  "changelog": "## Conseiller Élite 0.7.7\n\n**Mises à jour**\n- À chaque chargement du jeu, l'extension vérifie si une nouvelle version existe. Si oui, une poignée verte « MAJ » apparaît.\n- Chrome, Opera, Edge : la poignée installe la nouvelle version en un clic.\n- Firefox : la poignée ouvre la page de téléchargement.",
+  "changelog": "## Conseiller Élite 0.7.8\n\n**Mises à jour**\n- Après une mise à jour, une carte « Quoi de neuf » montre la nouvelle version et ses nouveautés.\n- Le menu ⚙ affiche la version installée, et la nouvelle version quand il y en a une.",
   "chrome": {
-    "file": "chrome/conseiller-elite-chrome-0.7.7.zip",
-    "sha256": "355d1d782d76409459bf69b77755c6cab32e45fc1e619e534c853e62144185b0",
-    "size": 309461
+    "file": "chrome/conseiller-elite-chrome-0.7.8.zip",
+    "sha256": "314b9769374e9bc501850b43ae49d0f099800015d53a424c9fab46b8659102ee",
+    "size": 310775
   },
   "firefox": {
-    "file": "firefox/conseiller-elite-firefox-0.7.7.zip",
-    "sha256": "4fd136f538d5f4c7bc3268572f6a1634f47feb14a379fc967d55b23ca4350beb",
-    "size": 300764
+    "file": "firefox/conseiller-elite-firefox-0.7.8.zip",
+    "sha256": "09e49f9dd660ec2904d28011a3c4e335e5468d3306d0241d9bfc6ed55697e181",
+    "size": 302018
   }
 }
