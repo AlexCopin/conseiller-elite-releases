@@ -1,15 +1,15 @@
 {
-  "version": "0.7.9",
+  "version": "0.8.0",
   "date": "2026-12-17",
-  "changelog": "## Conseiller Élite 0.7.9\n\n**Élite**\n- L'équipe parfaite (Élite et Souterrain) pioche dans tout le jeu, même les Pokémon que tu n'as pas : niveau 100, chromatiques, Méga comprises sauf les Méga-légendaires.\n- À taux de victoire égal, l'équipe la plus rapide passe devant.\n\n**Events**\n- Nouvel onglet Events.\n- Tour de Combat : l'étage que tu atteins cette semaine avec ta collection, selon les règles de la Tour.\n- Les 10 Pokémon à monter, méga-évoluer ou obtenir pour aller plus haut.\n- Fabrique de Bonbons : la meilleure équipe de 6 de ton PC pour le type du jour, à côté de ton équipe actuelle.\n\n**Panneau**\n- Les onglets deviennent des icônes compactes : leur nom et leur état sortent au survol, l'onglet ouvert garde son nom.",
+  "changelog": "## Conseiller Élite 0.8.0\n\n**Élite**\n- L'équipe parfaite (Élite et Souterrain) pioche dans tout le jeu, même les Pokémon que tu n'as pas : niveau 100, chromatiques, Méga comprises sauf les Méga-légendaires.\n- À taux de victoire égal, l'équipe la plus rapide passe devant.\n\n**Events**\n- Nouvel onglet Events.\n- Tour de Combat : l'étage que tu atteins cette semaine avec ta collection, selon les règles de la Tour.\n- Les 10 Pokémon à monter, méga-évoluer ou obtenir pour aller plus haut.\n- Fabrique de Bonbons : la meilleure équipe de 6 de ton PC pour le type du jour, à côté de ton équipe actuelle.\n\n**Panneau**\n- Les onglets deviennent des icônes compactes : leur nom et leur état sortent au survol, l'onglet ouvert garde son nom.",
   "chrome": {
-    "file": "chrome/conseiller-elite-chrome-0.7.9.zip",
-    "sha256": "65841c1a9139e8ccbcbb2bbf1fa38b6029236b0281d5fb4fea4e0692c9ef0573",
-    "size": 337198
+    "file": "chrome/conseiller-elite-chrome-0.8.0.zip",
+    "sha256": "70ad8077de13b36f8428a74991d1316508792dbc30bbe7cd90f7b28c21381733",
+    "size": 337197
   },
   "firefox": {
-    "file": "firefox/conseiller-elite-firefox-0.7.9.zip",
-    "sha256": "654b3e09ce78578e994f4f92f423f187d894e2dda1ffc33016aab1050277e099",
-    "size": 328442
+    "file": "firefox/conseiller-elite-firefox-0.8.0.zip",
+    "sha256": "0b5685e43165d656286e8408744ebaca50101c0f4a11d708bdc5bd4a9e19360f",
+    "size": 328440
   }
 }
