@@ -1,15 +1,15 @@
 {
-  "version": "0.8.2",
+  "version": "0.8.3",
   "date": "2026-12-17",
-  "changelog": "## Conseiller Élite 0.8.2\n\n**Farm**\n- Nouvel onglet Farm : les zones où ton équipe gagne le plus d'XP, de ₽, ou un mélange des deux.\n- Les objets ramassés comptent en ₽ (prix de revente), les Bonbons XP trouvés en ville comptent en XP.\n- Dresseurs, champions, hordes et baies actives sont pris en compte.\n- Vue Équipe : l'XP par heure et le temps jusqu'au niveau max de chaque membre, ami compris, même au PC.\n- Pension : le temps jusqu'au niveau max de chaque pensionnaire (×10 s'il est chromatique) ; sa famille en profite aussi.\n- Au survol, la comparaison pension contre ami pour chaque Pokémon.\n\n**Corrections**\n- Shiny : niveau de quelques dresseurs fixes corrigé (Badge Charbon, Badge Triple, La crise).",
+  "changelog": "## Conseiller Élite 0.8.3\n\n**Farm**\n- Vue Équipe : choisis le niveau visé (‹ Nv 90 ›) au lieu du Nv 100 ; les temps s'arrêtent à ce niveau.\n- À côté, le nombre de Super Bonbons qu'il faut pour finir l'équipe jusqu'au Nv 100 (vert si tu en as assez).",
   "chrome": {
-    "file": "chrome/conseiller-elite-chrome-0.8.2.zip",
-    "sha256": "1ff3fa24857fb06775b77284022da927b85670b71ef7050e6f471b25d39c99d2",
-    "size": 378143
+    "file": "chrome/conseiller-elite-chrome-0.8.3.zip",
+    "sha256": "c94a50ead2329ff50f30044bf8b4713a942bddbc7845d3cfa87f7d2b6e442fc8",
+    "size": 378931
   },
   "firefox": {
-    "file": "firefox/conseiller-elite-firefox-0.8.2.zip",
-    "sha256": "bd612975c10146b1619bc176778d034123e9d92b12d9c2b6a41df4abd8d3f3a8",
-    "size": 369388
+    "file": "firefox/conseiller-elite-firefox-0.8.3.zip",
+    "sha256": "cccaed8d60742b62c8e8dc05339afd65c04747bf6fbc10fe3478e075c76dbcd6",
+    "size": 370176
   }
 }
