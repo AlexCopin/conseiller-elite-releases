@@ -1,15 +1,15 @@
 {
-  "version": "0.8.1",
+  "version": "0.8.2",
   "date": "2026-12-17",
-  "changelog": "## Conseiller Élite 0.8.1\n\n**Souterrain**\n- Nouveau bouton « Répartir » : une équipe par emplacement libre, sans Pokémon en commun, là où elle rapporte le plus.\n- Le bloc « Répartition » en tête de l'onglet montre chaque emplacement avec son trio et son étage ; un clic l'affiche.\n- Dans le podium, « réparti » marque l'équipe envoyée et « Nom → 2 » un Pokémon qui part ailleurs.",
+  "changelog": "## Conseiller Élite 0.8.2\n\n**Farm**\n- Nouvel onglet Farm : les zones où ton équipe gagne le plus d'XP, de ₽, ou un mélange des deux.\n- Les objets ramassés comptent en ₽ (prix de revente), les Bonbons XP trouvés en ville comptent en XP.\n- Dresseurs, champions, hordes et baies actives sont pris en compte.\n- Vue Équipe : l'XP par heure et le temps jusqu'au niveau max de chaque membre, ami compris, même au PC.\n- Pension : le temps jusqu'au niveau max de chaque pensionnaire (×10 s'il est chromatique) ; sa famille en profite aussi.\n- Au survol, la comparaison pension contre ami pour chaque Pokémon.\n\n**Corrections**\n- Shiny : niveau de quelques dresseurs fixes corrigé (Badge Charbon, Badge Triple, La crise).",
   "chrome": {
-    "file": "chrome/conseiller-elite-chrome-0.8.1.zip",
-    "sha256": "5c8a50832edf7ada2434ddd1468c37e1ff5219666ea67fbe8a31a64b37f6cf42",
-    "size": 343470
+    "file": "chrome/conseiller-elite-chrome-0.8.2.zip",
+    "sha256": "1ff3fa24857fb06775b77284022da927b85670b71ef7050e6f471b25d39c99d2",
+    "size": 378143
   },
   "firefox": {
-    "file": "firefox/conseiller-elite-firefox-0.8.1.zip",
-    "sha256": "92a8d9b23bf72e3398bae6625a067020de59c71e9c285cb3d8045c8ca014c41b",
-    "size": 334715
+    "file": "firefox/conseiller-elite-firefox-0.8.2.zip",
+    "sha256": "bd612975c10146b1619bc176778d034123e9d92b12d9c2b6a41df4abd8d3f3a8",
+    "size": 369388
   }
 }
