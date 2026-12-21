@@ -1,15 +1,15 @@
 {
-  "version": "0.8.3",
-  "date": "2026-12-17",
-  "changelog": "## Conseiller Élite 0.8.3\n\n**Farm**\n- Vue Équipe : choisis le niveau visé (‹ Nv 90 ›) au lieu du Nv 100 ; les temps s'arrêtent à ce niveau.\n- À côté, le nombre de Super Bonbons qu'il faut pour finir l'équipe jusqu'au Nv 100 (vert si tu en as assez).",
+  "version": "0.8.4",
+  "date": "2026-12-21",
+  "changelog": "## Conseiller Élite 0.8.4\n\n**Élite**\n- La Méga légendaire du prochain raid (ou du raid du jour) est mise en avant en tête de la liste.\n- Le ✦ d'un légendaire se capture désormais : une Ball à 1 % par victoire dès le rang V, fini une fois capturé.\n- Sous le podium, le nombre de combats à prévoir pour cette capture.\n\n**Méga**\n- Pokémon sauvages et Géodes Méga : la chance monte aussi après une série sans la gemme.\n- Raids et lieux « ? » : la chance monte deux fois plus vite, comme dans le jeu.\n\n**Farm**\n- Ligues : le bonus de ₽ ne compte qu'à la première victoire contre chaque membre.\n- Dresseurs de route : leurs Pokémon suivent leur classe (sbires de Team, dresseurs typés), aussi pour le temps de farm Shiny.\n\n**Panneau**\n- Données du jeu v0.6.292.\n- Combats bloqués : gagnés si ton équipe garde une plus grande part de ses PV que l'adversaire, comme dans le jeu.",
   "chrome": {
-    "file": "chrome/conseiller-elite-chrome-0.8.3.zip",
-    "sha256": "c94a50ead2329ff50f30044bf8b4713a942bddbc7845d3cfa87f7d2b6e442fc8",
-    "size": 378931
+    "file": "chrome/conseiller-elite-chrome-0.8.4.zip",
+    "sha256": "acc728d1235c594e415f2835a4b238082e685bfbdf7df559efcc09873537a9ad",
+    "size": 385899
   },
   "firefox": {
-    "file": "firefox/conseiller-elite-firefox-0.8.3.zip",
-    "sha256": "cccaed8d60742b62c8e8dc05339afd65c04747bf6fbc10fe3478e075c76dbcd6",
-    "size": 370176
+    "file": "firefox/conseiller-elite-firefox-0.8.4.zip",
+    "sha256": "1089ef236a0f7ba784ada5134eacc78cf1ef73bdde0565af135c4ed788872f86",
+    "size": 377144
   }
 }
