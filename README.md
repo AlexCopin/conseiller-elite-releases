@@ -3,10 +3,10 @@
 Panneau à droite du jeu : meilleures équipes pour les Élites et le Souterrain, Méga-Gemmes et chromatiques.
 Projet de fan, sans lien avec Poke'Catch, Nintendo, Game Freak ou The Pokémon Company.
 
-## Dernière version : 0.8.4 (2026-12-21)
+## Dernière version : 0.8.5 (2026-12-23)
 
-- **Chrome, Opera, Edge** : [conseiller-elite-chrome-0.8.4.zip](chrome/conseiller-elite-chrome-0.8.4.zip)
-- **Firefox** : [conseiller-elite-firefox-0.8.4.zip](firefox/conseiller-elite-firefox-0.8.4.zip)
+- **Chrome, Opera, Edge** : [conseiller-elite-chrome-0.8.5.zip](chrome/conseiller-elite-chrome-0.8.5.zip)
+- **Firefox** : [conseiller-elite-firefox-0.8.5.zip](firefox/conseiller-elite-firefox-0.8.5.zip)
 
 Chaque zip contient un fichier INSTALLATION.txt : installation pas à pas.
 
@@ -21,27 +21,31 @@ poignée verte « MAJ » apparaît à droite du jeu.
 - **Firefox** : la poignée ouvre cette page. Télécharge le zip Firefox, décompresse-le à la place de l'ancien
   dossier, puis clique sur « Recharger » sur la carte de l'extension dans about:debugging.
 
-## Nouveautés de la 0.8.4
+## Nouveautés de la 0.8.5
 
 **Élite**
-- La Méga légendaire du prochain raid (ou du raid du jour) est mise en avant en tête de la liste.
-- Le ✦ d'un légendaire se capture désormais : une Ball à 1 % par victoire dès le rang V, fini une fois capturé.
-- Sous le podium, le nombre de combats à prévoir pour cette capture.
+- Les Pokémon prêtés par tes amis comptent dans tes équipes, un par équipe comme dans le jeu.
+- Pour qu'un prêt soit connu : place-le une fois dans une équipe du jeu. Le bouton « Prêts » les liste et permet de les couper.
+- Si tout le podium utilise un prêt, ta meilleure équipe sans prêt s'affiche en dessous.
+- Les Électrik ne peuvent plus être paralysés, et la rage des légendaires monte plus vite contre une équipe incomplète.
 
-**Méga**
-- Pokémon sauvages et Géodes Méga : la chance monte aussi après une série sans la gemme.
-- Raids et lieux « ? » : la chance monte deux fois plus vite, comme dans le jeu.
+**Souterrain**
+- Les prêts comptent aussi ici, avec le bonus de butin d'amitié quand il est connu.
 
-**Farm**
-- Ligues : le bonus de ₽ ne compte qu'à la première victoire contre chaque membre.
-- Dresseurs de route : leurs Pokémon suivent leur classe (sbires de Team, dresseurs typés), aussi pour le temps de farm Shiny.
+**Events**
+- Tour de Combat : tes Pokémon trop forts pour l'étage restent en réserve, comme dans le jeu. Le panneau montre l'équipe du départ et celle de tes plus forts.
+- Tour et Fabrique : un combat bloqué compte comme une défaite, sauf s'il te reste une plus grande part de PV.
+- Fabrique : le type du jour est connu sans avoir à lancer une course.
 
 **Panneau**
-- Données du jeu v0.6.292.
-- Combats bloqués : gagnés si ton équipe garde une plus grande part de ses PV que l'adversaire, comme dans le jeu.
+- Données du jeu v0.6.312.
+
+**Corrections**
+- « Répartir » ne laisse plus un emplacement vide quand il te reste des Pokémon à envoyer.
 
 ## Versions précédentes
 
+- 0.8.4 : [Chrome](chrome/conseiller-elite-chrome-0.8.4.zip) · [Firefox](firefox/conseiller-elite-firefox-0.8.4.zip)
 - 0.8.3 : [Chrome](chrome/conseiller-elite-chrome-0.8.3.zip) · [Firefox](firefox/conseiller-elite-firefox-0.8.3.zip)
 - 0.8.2 : [Chrome](chrome/conseiller-elite-chrome-0.8.2.zip) · [Firefox](firefox/conseiller-elite-firefox-0.8.2.zip)
 - 0.8.1 : [Chrome](chrome/conseiller-elite-chrome-0.8.1.zip) · [Firefox](firefox/conseiller-elite-firefox-0.8.1.zip)

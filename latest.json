@@ -1,15 +1,15 @@
 {
-  "version": "0.8.4",
-  "date": "2026-12-21",
-  "changelog": "## Conseiller Élite 0.8.4\n\n**Élite**\n- La Méga légendaire du prochain raid (ou du raid du jour) est mise en avant en tête de la liste.\n- Le ✦ d'un légendaire se capture désormais : une Ball à 1 % par victoire dès le rang V, fini une fois capturé.\n- Sous le podium, le nombre de combats à prévoir pour cette capture.\n\n**Méga**\n- Pokémon sauvages et Géodes Méga : la chance monte aussi après une série sans la gemme.\n- Raids et lieux « ? » : la chance monte deux fois plus vite, comme dans le jeu.\n\n**Farm**\n- Ligues : le bonus de ₽ ne compte qu'à la première victoire contre chaque membre.\n- Dresseurs de route : leurs Pokémon suivent leur classe (sbires de Team, dresseurs typés), aussi pour le temps de farm Shiny.\n\n**Panneau**\n- Données du jeu v0.6.292.\n- Combats bloqués : gagnés si ton équipe garde une plus grande part de ses PV que l'adversaire, comme dans le jeu.",
+  "version": "0.8.5",
+  "date": "2026-12-23",
+  "changelog": "## Conseiller Élite 0.8.5\n\n**Élite**\n- Les Pokémon prêtés par tes amis comptent dans tes équipes, un par équipe comme dans le jeu.\n- Pour qu'un prêt soit connu : place-le une fois dans une équipe du jeu. Le bouton « Prêts » les liste et permet de les couper.\n- Si tout le podium utilise un prêt, ta meilleure équipe sans prêt s'affiche en dessous.\n- Les Électrik ne peuvent plus être paralysés, et la rage des légendaires monte plus vite contre une équipe incomplète.\n\n**Souterrain**\n- Les prêts comptent aussi ici, avec le bonus de butin d'amitié quand il est connu.\n\n**Events**\n- Tour de Combat : tes Pokémon trop forts pour l'étage restent en réserve, comme dans le jeu. Le panneau montre l'équipe du départ et celle de tes plus forts.\n- Tour et Fabrique : un combat bloqué compte comme une défaite, sauf s'il te reste une plus grande part de PV.\n- Fabrique : le type du jour est connu sans avoir à lancer une course.\n\n**Panneau**\n- Données du jeu v0.6.312.\n\n**Corrections**\n- « Répartir » ne laisse plus un emplacement vide quand il te reste des Pokémon à envoyer.",
   "chrome": {
-    "file": "chrome/conseiller-elite-chrome-0.8.4.zip",
-    "sha256": "acc728d1235c594e415f2835a4b238082e685bfbdf7df559efcc09873537a9ad",
-    "size": 385899
+    "file": "chrome/conseiller-elite-chrome-0.8.5.zip",
+    "sha256": "cdc6586964a6a806a22701b502814b2eb4255f301b659048bb445edc78304685",
+    "size": 394655
   },
   "firefox": {
-    "file": "firefox/conseiller-elite-firefox-0.8.4.zip",
-    "sha256": "1089ef236a0f7ba784ada5134eacc78cf1ef73bdde0565af135c4ed788872f86",
-    "size": 377144
+    "file": "firefox/conseiller-elite-firefox-0.8.5.zip",
+    "sha256": "2971ebad58984ad377881fef9ae92edd67288f55e02c8b2e7741e87ec206a35c",
+    "size": 385899
   }
 }
