@@ -1,15 +1,15 @@
 {
-  "version": "0.8.6",
+  "version": "0.8.7",
   "date": "2026-12-27",
-  "changelog": "## Conseiller Élite 0.8.6\n\n**Élite**\n- Les raids Méga légendaires affaiblissent ou renforcent certains types : c'est compté, et affiché sur la ligne « Lieu ».\n- Le bonus de nuit (Spectre, Ténèbres) dépend du lieu et plus de l'heure.\n- Un shiny prêté prend le bonus shiny de ton ami, pas le tien.\n\n**Méga**\n- Les raids de pluie et de neige comptent aussi quand cette météo tombe d'elle-même.\n- Baie Pommo : une heure de raid en plus. Horde : un essai de gemme par Pokémon.\n\n**Souterrain**\n- Les 6 nouveaux thèmes sont là, 12 en tout.\n- Étages plus rapides : durées, butin et « Meilleur départ » recalculés.\n- Le jeu a remis les records à zéro, mais tes départs débloqués restent ouverts.\n- Nouvelle ligne « Ton record ici » : ta meilleure équipe sur le thème. Les recherches s'en servent aussi.\n\n**Farm**\n- Une Ligue déjà gagnée ne donne plus son bonus d'XP : le classement des zones en tient compte.\n\n**Events**\n- Tour de Combat : les Pokémon uniques (Pichu Troizépi, Pikachu spéciaux) ne sont plus proposés.\n\n**Panneau**\n- Données du jeu v0.6.35.",
+  "changelog": "## Conseiller Élite 0.8.7\n\n**Élite**\n- Tous les Pokémon prêtés par tes amis comptent, sans avoir à les placer dans une équipe. La liste suit celle du jeu.\n- Nouveau : le raid chroma du jour, en haut de la liste. La meilleure équipe avec 2 Pokémon à toi et jusqu'à 4 prêts, complétée par les dresseurs du raid.\n- Ouvre la page Raid du jeu une fois par jour pour que l'extension connaisse les dresseurs.\n\n**Souterrain**\n- Tous les prêts de tes amis comptent ici aussi.\n- Le bonus de butin lié à l'amitié est exact.\n\n**Panneau**\n- Liste « Prêts » : × met un prêt de côté, + le remet.\n\n**Corrections**\n- La riposte des boss compte mieux les attaques à plusieurs coups.",
   "chrome": {
-    "file": "chrome/conseiller-elite-chrome-0.8.6.zip",
-    "sha256": "96a75539d75dde3776fb3b28050f0f99e75c9e91cc9bbbe2727a7a27394df1e8",
-    "size": 398830
+    "file": "chrome/conseiller-elite-chrome-0.8.7.zip",
+    "sha256": "e494a9ae2b0faf2d864eefa42746bfd0ed3cfaf5f74e93b6d0fb2995ee98c449",
+    "size": 406409
   },
   "firefox": {
-    "file": "firefox/conseiller-elite-firefox-0.8.6.zip",
-    "sha256": "e0210c7857bb8fafbb1e824f358452b1903e06aff1cc8cd949547799f0135dcc",
-    "size": 390076
+    "file": "firefox/conseiller-elite-firefox-0.8.7.zip",
+    "sha256": "63908800158c606fac25ef526757b7796464a01f06022790c1ca65cfaa808e03",
+    "size": 397654
   }
 }

@@ -3,10 +3,10 @@
 Panneau à droite du jeu : meilleures équipes pour les Élites et le Souterrain, Méga-Gemmes et chromatiques.
 Projet de fan, sans lien avec Poke'Catch, Nintendo, Game Freak ou The Pokémon Company.
 
-## Dernière version : 0.8.6 (2026-12-27)
+## Dernière version : 0.8.7 (2026-12-27)
 
-- **Chrome, Opera, Edge** : [conseiller-elite-chrome-0.8.6.zip](chrome/conseiller-elite-chrome-0.8.6.zip)
-- **Firefox** : [conseiller-elite-firefox-0.8.6.zip](firefox/conseiller-elite-firefox-0.8.6.zip)
+- **Chrome, Opera, Edge** : [conseiller-elite-chrome-0.8.7.zip](chrome/conseiller-elite-chrome-0.8.7.zip)
+- **Firefox** : [conseiller-elite-firefox-0.8.7.zip](firefox/conseiller-elite-firefox-0.8.7.zip)
 
 Chaque zip contient un fichier INSTALLATION.txt : installation pas à pas.
 
@@ -21,34 +21,26 @@ poignée verte « MAJ » apparaît à droite du jeu.
 - **Firefox** : la poignée ouvre cette page. Télécharge le zip Firefox, décompresse-le à la place de l'ancien
   dossier, puis clique sur « Recharger » sur la carte de l'extension dans about:debugging.
 
-## Nouveautés de la 0.8.6
+## Nouveautés de la 0.8.7
 
 **Élite**
-- Les raids Méga légendaires affaiblissent ou renforcent certains types : c'est compté, et affiché sur la ligne « Lieu ».
-- Le bonus de nuit (Spectre, Ténèbres) dépend du lieu et plus de l'heure.
-- Un shiny prêté prend le bonus shiny de ton ami, pas le tien.
-
-**Méga**
-- Les raids de pluie et de neige comptent aussi quand cette météo tombe d'elle-même.
-- Baie Pommo : une heure de raid en plus. Horde : un essai de gemme par Pokémon.
+- Tous les Pokémon prêtés par tes amis comptent, sans avoir à les placer dans une équipe. La liste suit celle du jeu.
+- Nouveau : le raid chroma du jour, en haut de la liste. La meilleure équipe avec 2 Pokémon à toi et jusqu'à 4 prêts, complétée par les dresseurs du raid.
+- Ouvre la page Raid du jeu une fois par jour pour que l'extension connaisse les dresseurs.
 
 **Souterrain**
-- Les 6 nouveaux thèmes sont là, 12 en tout.
-- Étages plus rapides : durées, butin et « Meilleur départ » recalculés.
-- Le jeu a remis les records à zéro, mais tes départs débloqués restent ouverts.
-- Nouvelle ligne « Ton record ici » : ta meilleure équipe sur le thème. Les recherches s'en servent aussi.
-
-**Farm**
-- Une Ligue déjà gagnée ne donne plus son bonus d'XP : le classement des zones en tient compte.
-
-**Events**
-- Tour de Combat : les Pokémon uniques (Pichu Troizépi, Pikachu spéciaux) ne sont plus proposés.
+- Tous les prêts de tes amis comptent ici aussi.
+- Le bonus de butin lié à l'amitié est exact.
 
 **Panneau**
-- Données du jeu v0.6.35.
+- Liste « Prêts » : × met un prêt de côté, + le remet.
+
+**Corrections**
+- La riposte des boss compte mieux les attaques à plusieurs coups.
 
 ## Versions précédentes
 
+- 0.8.6 : [Chrome](chrome/conseiller-elite-chrome-0.8.6.zip) · [Firefox](firefox/conseiller-elite-firefox-0.8.6.zip)
 - 0.8.5 : [Chrome](chrome/conseiller-elite-chrome-0.8.5.zip) · [Firefox](firefox/conseiller-elite-firefox-0.8.5.zip)
 - 0.8.4 : [Chrome](chrome/conseiller-elite-chrome-0.8.4.zip) · [Firefox](firefox/conseiller-elite-firefox-0.8.4.zip)
 - 0.8.3 : [Chrome](chrome/conseiller-elite-chrome-0.8.3.zip) · [Firefox](firefox/conseiller-elite-firefox-0.8.3.zip)
