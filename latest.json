@@ -1,15 +1,15 @@
 {
-  "version": "0.8.8",
-  "date": "2026-12-27",
-  "changelog": "## Conseiller Élite 0.8.8\n\n**Élite**\n- Nouveau : la Ligue Élite des 6 régions, paliers I à V (« Changer », puis « Ligue »).\n- La meilleure équipe pour battre tous les dresseurs d'affilée, avec un prêt d'ami au plus.\n- Tes chances contre chaque dresseur, pour voir tout de suite celui qui bloque.\n- Le nombre d'essais et la durée moyenne pour gagner la Ligue, défaites comprises.\n- Une Ligue en cours dans le jeu s'affiche toute seule.",
+  "version": "0.8.9",
+  "date": "2026-12-31",
+  "changelog": "## Conseiller Élite 0.8.9\n\n**Élite**\n- À jour avec le jeu v0.6.401 : PV et force des boss, relance tes analyses.\n- La rage du boss monte plus vite à chaque K.O. dans ton équipe, comme dans le jeu.\n- Attaques à puissance variable bien comptées (Éruption, Gigotage, Châtiment, Façade…).\n- Arceus prend ta meilleure forme contre chaque adversaire, avec le bonus de tes formes au rang 5.\n\n**Méga**\n- Les Méga légendaires ouvertes ensemble (Latias et Latios par exemple) sont mises en avant ensemble.\n- La chance de capture monte à partir du 250e essai, et les combats à prévoir en tiennent compte.\n- Baie Pommo : une seule heure de raid en plus.\n\n**Souterrain**\n- Nouvelles tables de butin, sans les plaques dont tu as déjà la forme d'Arceus.\n\n**Events**\n- Tour de Combat : adversaires chromatiques comptés à partir de l'étage 201.\n\n**Farm**\n- Pension : ×5 bonbons pour un chromatique, Pokémon de support (Nanméouïe, Mew, Victini…) et nouvelles places comptés.\n\n**Prêts**\n- Un prêt retiré ou ajouté à une date donnée par ton ami est compté au bon moment.",
   "chrome": {
-    "file": "chrome/conseiller-elite-chrome-0.8.8.zip",
-    "sha256": "fe1606aad114de889cd60bfdb80f55aa791e9a49bf97a08a6492264ea1fa914e",
-    "size": 417643
+    "file": "chrome/conseiller-elite-chrome-0.8.9.zip",
+    "sha256": "77400378be8b9e9dda8c1719c9e82c2ff735a0e98f408e0e2909a86256e86ba8",
+    "size": 426763
   },
   "firefox": {
-    "file": "firefox/conseiller-elite-firefox-0.8.8.zip",
-    "sha256": "28dcb7fe0d5447eb84e3686fbb5ccfc4eef59527a42ac8110c15ae360e4f9d21",
-    "size": 408889
+    "file": "firefox/conseiller-elite-firefox-0.8.9.zip",
+    "sha256": "cc4f27ebe1eb0ab455b62350cc2d03a947fb04518a45d293383aa8ca5304bc99",
+    "size": 418010
   }
 }

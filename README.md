@@ -3,10 +3,10 @@
 Panneau à droite du jeu : meilleures équipes pour les Élites et le Souterrain, Méga-Gemmes et chromatiques.
 Projet de fan, sans lien avec Poke'Catch, Nintendo, Game Freak ou The Pokémon Company.
 
-## Dernière version : 0.8.8 (2026-12-27)
+## Dernière version : 0.8.9 (2026-12-31)
 
-- **Chrome, Opera, Edge** : [conseiller-elite-chrome-0.8.8.zip](chrome/conseiller-elite-chrome-0.8.8.zip)
-- **Firefox** : [conseiller-elite-firefox-0.8.8.zip](firefox/conseiller-elite-firefox-0.8.8.zip)
+- **Chrome, Opera, Edge** : [conseiller-elite-chrome-0.8.9.zip](chrome/conseiller-elite-chrome-0.8.9.zip)
+- **Firefox** : [conseiller-elite-firefox-0.8.9.zip](firefox/conseiller-elite-firefox-0.8.9.zip)
 
 Chaque zip contient un fichier INSTALLATION.txt : installation pas à pas.
 
@@ -21,17 +21,34 @@ poignée verte « MAJ » apparaît à droite du jeu.
 - **Firefox** : la poignée ouvre cette page. Télécharge le zip Firefox, décompresse-le à la place de l'ancien
   dossier, puis clique sur « Recharger » sur la carte de l'extension dans about:debugging.
 
-## Nouveautés de la 0.8.8
+## Nouveautés de la 0.8.9
 
 **Élite**
-- Nouveau : la Ligue Élite des 6 régions, paliers I à V (« Changer », puis « Ligue »).
-- La meilleure équipe pour battre tous les dresseurs d'affilée, avec un prêt d'ami au plus.
-- Tes chances contre chaque dresseur, pour voir tout de suite celui qui bloque.
-- Le nombre d'essais et la durée moyenne pour gagner la Ligue, défaites comprises.
-- Une Ligue en cours dans le jeu s'affiche toute seule.
+- À jour avec le jeu v0.6.401 : PV et force des boss, relance tes analyses.
+- La rage du boss monte plus vite à chaque K.O. dans ton équipe, comme dans le jeu.
+- Attaques à puissance variable bien comptées (Éruption, Gigotage, Châtiment, Façade…).
+- Arceus prend ta meilleure forme contre chaque adversaire, avec le bonus de tes formes au rang 5.
+
+**Méga**
+- Les Méga légendaires ouvertes ensemble (Latias et Latios par exemple) sont mises en avant ensemble.
+- La chance de capture monte à partir du 250e essai, et les combats à prévoir en tiennent compte.
+- Baie Pommo : une seule heure de raid en plus.
+
+**Souterrain**
+- Nouvelles tables de butin, sans les plaques dont tu as déjà la forme d'Arceus.
+
+**Events**
+- Tour de Combat : adversaires chromatiques comptés à partir de l'étage 201.
+
+**Farm**
+- Pension : ×5 bonbons pour un chromatique, Pokémon de support (Nanméouïe, Mew, Victini…) et nouvelles places comptés.
+
+**Prêts**
+- Un prêt retiré ou ajouté à une date donnée par ton ami est compté au bon moment.
 
 ## Versions précédentes
 
+- 0.8.8 : [Chrome](chrome/conseiller-elite-chrome-0.8.8.zip) · [Firefox](firefox/conseiller-elite-firefox-0.8.8.zip)
 - 0.8.7 : [Chrome](chrome/conseiller-elite-chrome-0.8.7.zip) · [Firefox](firefox/conseiller-elite-firefox-0.8.7.zip)
 - 0.8.6 : [Chrome](chrome/conseiller-elite-chrome-0.8.6.zip) · [Firefox](firefox/conseiller-elite-firefox-0.8.6.zip)
 - 0.8.5 : [Chrome](chrome/conseiller-elite-chrome-0.8.5.zip) · [Firefox](firefox/conseiller-elite-firefox-0.8.5.zip)
